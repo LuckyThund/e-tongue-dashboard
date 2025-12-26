@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>E-Tongue Data Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <header class="top-header">
+    <div class="title-box">
+      <div class="icon">🧪</div>
+      <div>
+        <h1>E-Tongue Data Dashboard</h1>
+        <p>Ayurvedic Herb Taste Analysis System</p>
+      </div>
+    </div>
+
+    <div id="status" class="status connected">● Connected</div>
+  </header>
+
+  <!-- SENSOR CARDS -->
+  <div class="cards">
+    <div class="card">
+      <p>pH Level</p>
+      <h2><span id="ph">--</span> pH</h2>
+    </div>
+
+    <div class="card">
+      <p>TDS</p>
+      <h2><span id="tds">--</span> ppm</h2>
+    </div>
+
+    <div class="card">
+      <p>Turbidity</p>
+      <h2><span id="turb">--</span> NTU</h2>
+    </div>
+
+    <div class="card">
+      <p>Temperature</p>
+      <h2><span id="temp">--</span> °C</h2>
+    </div>
+  </div>
+
+  <!-- RASA -->
+  <div class="rasa-box">
+    <p>IDENTIFIED RASA</p>
+    <h3 id="rasa">Neutral / Unidentified</h3>
+    <p class="desc">
+      Based on real-time sensor analysis of pH, TDS, turbidity and temperature
+    </p>
+  </div>
+
+  <!-- GRAPHS -->
+  <div class="graphs">
+    <div class="graph-card">
+      <h3>Sensor Data Trends</h3>
+      <canvas id="lineChart"></canvas>
+    </div>
+
+    <div class="graph-card">
+      <h3>Taste Fingerprint Analysis</h3>
+      <canvas id="radarChart"></canvas>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>
+    E-Tongue Ayurvedic Herb Analysis System © 2026<br>
+    ESP32-Based Automated Rasa Identification
+  </p>
+</footer>
+
+<!-- JS -->
+<script src="js/config.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/rasa.js"></script>                          
+<script src="js/app.js"></script>
+
+</body>
+</html>
